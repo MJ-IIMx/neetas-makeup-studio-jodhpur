@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neeta's Makeup Studio &amp; Academy — Jodhpur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <!-- TOP EDITORIAL BAR -->
+  <header class="topbar">
+    <button type="button" class="menu-trigger" id="menuOpen" aria-label="Open navigation menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <a href="#top" class="wordmark">Neeta's</a>
+
+    <a href="#contact" class="topbar-cta">Inquire</a>
+  </header>
+
+  <!-- FULL-SCREEN OVERLAY MENU -->
+  <aside class="drawer" id="navDrawer" aria-hidden="true">
+    <div class="drawer-inner">
+      <div class="drawer-top">
+        <button type="button" class="drawer-close" id="menuClose" aria-label="Close menu">&times;</button>
+        <span class="drawer-brand">Neeta's Makeup Studio &amp; Academy</span>
+      </div>
+
+      <ul class="drawer-list active" id="mainNavList">
+        <li><a href="#top" class="drawer-link">Home</a></li>
+        <li><button type="button" class="drawer-subbtn" data-target="servicesSubList">Services <span>&rsaquo;</span></button></li>
+        <li><a href="#atelier" class="drawer-link">Neeta Jain &amp; Academy</a></li>
+        <li><a href="#lookbook" class="drawer-link">Lookbook</a></li>
+        <li><a href="#contact" class="drawer-link">Jodhpur &amp; Booking</a></li>
+      </ul>
+
+      <ul class="drawer-list" id="servicesSubList">
+        <li><button type="button" class="drawer-back" data-back="mainNavList">&larr; Back</button></li>
+        <li><a href="#makeup-craft" class="drawer-link">Ultra HD, HD &amp; Airbrush</a></li>
+        <li><a href="#occasion-rates" class="drawer-link">Occasion &amp; Bridal Rates</a></li>
+        <li><a href="#salon-menu" class="drawer-link">Bridal Packages</a></li>
+        <li><a href="#salon-menu" class="drawer-link">Hair &amp; Salon Menu</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- SOOTHING ROYAL HERO -->
+  <section class="hero-stage" aria-label="Featured studio portrait">
+    <div class="hero-media">
+      <img src="images/1001076040.jpg" alt="Bridal portrait in rose and gold attire by Neeta's Makeup Studio & Academy" decoding="async" fetchpriority="high" />
+    </div>
+    <div class="hero-scrim"></div>
+
+    <div class="hero-overlay">
+      <p class="hero-location">Jodhpur &bull; Chopasni Housing Board</p>
+      <div class="hero-arch-rule"></div>
+      <h1>Royal poise, <em>serenely</em> worn.</h1>
+      <p class="hero-desc">
+        Signature HD, Ultra HD &amp; Airbrush makeup artistry paired with restorative salon care by Neeta Jain in Jodhpur.
+      </p>
+      <div class="hero-links">
+        <a href="#makeup-craft" class="pill-gold">Makeup &amp; Rates</a>
+        <a href="#salon-menu" class="pill-sand">Hair &amp; Salon</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILLAR 1: MAKEUP ARTISTRY (ULTRA HD, HD, AIRBRUSH + KITS + INCLUSIONS) -->
+  <section id="makeup-craft" class="editorial-band band-sandstone">
+    <div class="wrap">
+      <div class="editorial-intro">
+        <p class="eyebrow-tag">Signature Makeup</p>
+        <h2>Three finishes, <em>tailored</em> to your celebration.</h2>
+        <p class="editorial-copy">
+          Makeup is the heart of our studio—crafted in Jodhpur with calm precision across <strong>Ultra HD</strong>, <strong>HD</strong>, and <strong>Airbrush</strong> finishes to suit daylight ceremonies, sangeet lights, and wedding pheras.
+        </p>
+      </div>
+
+      <div class="craft-grid">
+        <article class="craft-item">
+          <div class="craft-media">
+            <img src="images/1001076043.jpg" alt="Ultra HD bridal makeup look" decoding="async" />
+          </div>
+          <div class="craft-body">
+            <h3>Ultra HD Makeup</h3>
+            <p>
+              Refined, second-skin luminosity using luxury house formulas for crisp close-ups, long celebration hours, and effortless poise under studio or evening lighting.
+            </p>
+          </div>
+        </article>
+
+        <article class="craft-item">
+          <div class="craft-media">
+            <img src="images/party.jpg" alt="HD celebration makeup look" decoding="async" />
+          </div>
+          <div class="craft-body">
+            <h3>HD Makeup</h3>
+            <p>
+              Defined, high-clarity complexion work with seamless blending and rich dimension—ideal for festive gatherings, haldi, engagement, and wedding portraits.
+            </p>
+          </div>
+        </article>
+
+        <article class="craft-item">
+          <div class="craft-media">
+            <img src="images/airbrush.jpg" alt="Airbrush makeup look" decoding="async" />
+          </div>
+          <div class="craft-body">
+            <h3>Airbrush Makeup</h3>
+            <p>
+              A whisper-light, micro-mist application delivering a smooth, even veil that feels comfortable and stays composed through long festivities.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <!-- PRODUCT TIERS: HD VS ULTRA HD -->
+      <div class="kit-grid">
+        <div class="kit-card kit-card-hd">
+          <div class="kit-header-row">
+            <p class="kit-kicker">Curated Palette</p>
+            <span class="kit-badge">HD Kit</span>
+          </div>
+          <h3>HD Product Lineup</h3>
+          <p class="kit-brands">NARS &bull; Huda Beauty &bull; MAC &bull; Too Faced</p>
+        </div>
+
+        <div class="kit-card kit-card-royal">
+          <div class="kit-header-row">
+            <p class="kit-kicker">Luxury Edit</p>
+            <span class="kit-badge kit-badge-gold">Ultra HD Kit</span>
+          </div>
+          <h3>Ultra HD Product Lineup</h3>
+          <p class="kit-brands">Dior &bull; Est&eacute;e Lauder &bull; Lanc&ocirc;me &bull; YSL &bull; Charlotte Tilbury &bull; Haus Labs &bull; Bobbi Brown</p>
+        </div>
+      </div>
+
+      <!-- COMPLETE INCLUSIONS & OPTIONAL ADD-ONS -->
+      <div class="inclusion-panel">
+        <div class="inclusion-group">
+          <span class="inclusion-label">Included With Your Look</span>
+          <div class="inclusion-pills">
+            <span>Makeup</span>
+            <span>Hairstyle</span>
+            <span>Draping</span>
+            <span>Eyelashes</span>
+            <span>Eye Lenses</span>
+          </div>
+        </div>
+
+        <div class="inclusion-divider"></div>
+
+        <div class="inclusion-group">
+          <span class="inclusion-label">Optional &amp; Add-On Styling</span>
+          <div class="inclusion-pills">
+            <span class="pill-addon">Hair Extensions (Paid Add-on)</span>
+            <span class="pill-addon">Hair Accessories (Available on Request)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OCCASION & CELEBRATION TARIFF -->
+  <section id="occasion-rates" class="editorial-band band-sandstone band-top-rule">
+    <div class="wrap">
+      <div class="editorial-intro">
+        <p class="eyebrow-tag">Occasion &amp; Bridal Tariff</p>
+        <h2>Transparent tiers for <em>every</em> ceremony.</h2>
+        <p class="editorial-copy">
+          Select your celebration below—pricing varies by finish, styling detail, and occasion tier.
+        </p>
+      </div>
+
+      <div class="occasion-grid">
+        <article class="occasion-card">
+          <div class="occasion-top">
+            <h3>Haldi</h3>
+            <span class="occasion-tag">Daylight Glow</span>
+          </div>
+          <div class="occasion-tiers">
+            <div><span>Standard Tier</span><strong>&#8377;6,000</strong></div>
+            <div><span>Signature Tier</span><strong>&#8377;8,000</strong></div>
+          </div>
+        </article>
+
+        <article class="occasion-card">
+          <div class="occasion-top">
+            <h3>Mayra</h3>
+            <span class="occasion-tag">Festive Grace</span>
+          </div>
+          <div class="occasion-tiers">
+            <div><span>Occasion Look</span><strong>&#8377;5,000</strong></div>
+          </div>
+        </article>
+
+        <article class="occasion-card">
+          <div class="occasion-top">
+            <h3>Engagement</h3>
+            <span class="occasion-tag">Poised &amp; Radiant</span>
+          </div>
+          <div class="occasion-tiers">
+            <div><span>Standard Tier</span><strong>&#8377;6,000</strong></div>
+            <div><span>Signature Tier</span><strong>&#8377;8,000</strong></div>
+          </div>
+        </article>
+
+        <article class="occasion-card">
+          <div class="occasion-top">
+            <h3>Sangeet Look</h3>
+            <span class="occasion-tag">Evening &amp; Stage</span>
+          </div>
+          <div class="occasion-tiers">
+            <div><span>Tier I</span><strong>&#8377;8,000</strong></div>
+            <div><span>Tier II</span><strong>&#8377;10,000</strong></div>
+            <div><span>Tier III</span><strong>&#8377;12,000</strong></div>
+          </div>
+        </article>
+
+        <article class="occasion-card occasion-featured">
+          <div class="occasion-top">
+            <h3>Wedding</h3>
+            <span class="occasion-tag">Bridal Signature</span>
+          </div>
+          <div class="occasion-tiers">
+            <div><span>Tier I</span><strong>&#8377;10,000</strong></div>
+            <div><span>Tier II</span><strong>&#8377;13,000</strong></div>
+            <div><span>Tier III</span><strong>&#8377;15,000</strong></div>
+          </div>
+        </article>
+
+        <article class="occasion-card">
+          <div class="occasion-top">
+            <h3>Non-HD Wedding</h3>
+            <span class="occasion-tag">Classic Bridal</span>
+          </div>
+          <div class="occasion-tiers">
+            <div><span>Bridal Look</span><strong>&#8377;9,000</strong></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="inline-note">
+        <span>Looking for bespoke bridal dates or artist workshops in Jodhpur?</span>
+        <a href="#contact">Speak with the studio &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDER PORTRAIT + STUDIO & ACADEMY STORY -->
+  <section id="atelier" class="editorial-band band-royal">
+    <div class="wrap atelier-grid">
+      <aside class="founder-card">
+        <div class="founder-photo">
+          <img src="images/1000055661.jpg" alt="Neeta Jain, Founder of Neeta's Makeup Studio & Academy in Jodhpur" loading="lazy" decoding="async" />
+        </div>
+        <div class="founder-meta">
+          <span class="founder-role">Founder &amp; Lead Educator</span>
+          <h3>Neeta Jain</h3>
+          <p class="founder-certs">Certified by Parul Garg &bull; UV Ghai &bull; Rimpy Aashish Makeover</p>
+        </div>
+      </aside>
+
+      <div class="atelier-text">
+        <p class="eyebrow-tag">Studio &amp; Academy</p>
+        <h2>Crafted with experience, <em>shared</em> with intent.</h2>
+        <p>
+          Leading <strong>Neeta's Makeup Studio &amp; Academy</strong> in Sector 21E, Chopasni Housing Board, Jodhpur, <strong>Neeta Jain</strong> brings together hands-on bridal artistry, workshops, and personal mentorship for aspiring makeup artists.
+        </p>
+        <p>
+          Her artistry reflects dedicated training and certifications with <strong>Parul Garg</strong>, <strong>UV Ghai</strong>, and <strong>Rimpy Aashish Makeover</strong>, blending modern skin-first finishing with warm Marwar hospitality.
+        </p>
+        <p>
+          Every client who sits in our chair—and every student who trains at our academy—receives calm, attentive guidance.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOOKBOOK CATALOGUE (TOP 9 CURATED FRAMES, LAZY-LOADED) -->
+  <section id="lookbook" class="editorial-band band-sandstone">
+    <div class="wrap">
+      <div class="editorial-intro">
+        <p class="eyebrow-tag">Lookbook</p>
+        <h2>Curated frames from <em>the chair</em>.</h2>
+        <p class="editorial-copy">
+          Selected bridal, festive, and evening looks crafted across Jodhpur celebrations.
+        </p>
+      </div>
+
+      <div class="lookbook-masonry">
+        <figure class="look-frame"><img src="images/party.jpg" alt="Celebration look with kundan adornment" loading="lazy" decoding="async" /></figure>
+        <figure class="look-frame"><img src="images/SAVE_20261127_171358.jpg" alt="Regal bridal portrait" loading="lazy" decoding="async" /></figure>
+        <figure class="look-frame"><img src="images/SAVE_20261127_171726.jpg" alt="Evening celebration makeup look" loading="lazy" decoding="async" /></figure>
+        <figure class="look-frame"><img src="images/1001667156.jpg" alt="Classic bridal adornment" loading="lazy" decoding="async" /></figure>
+        <figure class="look-frame"><img src="images/airbrush.jpg" alt="Airbrush styling portrait" loading="lazy" decoding="async" /></figure>
+        <figure class="look-frame"><img src="images/SAVE_20261127_171346.jpg" alt="Bridal eye and jewellery detail" loading="lazy" decoding="async" /></figure>
+        <figure class="look-frame"><img src="images/SAVE_20261127_171750.jpg" alt="Evening glam look" loading="lazy" decoding="async" /></figure>
+        <figure class="look-frame"><img src="images/SAVE_20261127_171554.jpg" alt="Crimson bridal look" loading="lazy" decoding="async" /></figure>
+        <figure class="look-frame"><img src="images/SAVE_20261127_171412.jpg" alt="Soft bridal finish" loading="lazy" decoding="async" /></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILLAR 2: HAIR & SALON SERVICES + RATES -->
+  <section id="salon-menu" class="editorial-band band-sandstone band-top-rule">
+    <div class="wrap">
+      <div class="editorial-intro">
+        <p class="eyebrow-tag">Salon Services</p>
+        <h2>Restorative hair, skin &amp; <em>bridal</em> care.</h2>
+        <p class="editorial-copy">
+          Complete salon treatments, pre-bridal packages, hair care, threading, waxing, and hand &amp; foot rituals in Jodhpur.
+        </p>
+      </div>
+
+      <!-- BRIDAL PACKAGES (SINGLE-LINE TITLES) -->
+      <div class="rate-category">
+        <h3 class="category-heading">Bridal Packages</h3>
+        <div class="pkg-grid">
+          <div class="pkg-card">
+            <div class="pkg-head">
+              <h4 class="pkg-title-single">Bridal Package I</h4>
+              <span class="pkg-price">&#8377;5,000/-</span>
+            </div>
+            <p>O3+ Facial, O3+ Bleach, Body Bleach, Body Wax, Manicure &amp; Pedicure, Hair Spa, Haircut, Body Polishing, Eyebrow.</p>
+          </div>
+
+          <div class="pkg-card pkg-featured">
+            <div class="pkg-head">
+              <h4 class="pkg-title-single">Bridal Package II</h4>
+              <span class="pkg-price">&#8377;7,000/-</span>
+            </div>
+            <p>O3+ Facial, O3+ Bleach, Diamond Body Bleach, Rica Body Wax, Manicure &amp; Pedicure, L'Or&eacute;al Hair Spa, Haircut, Diamond Body Polishing, Eyebrow, Bikini Wax, One Diamond Cleanup (15 Days Prior).</p>
+          </div>
+
+          <div class="pkg-card">
+            <div class="pkg-head">
+              <h4 class="pkg-title-single">Bridal Package III</h4>
+              <span class="pkg-price">&#8377;12,000/-</span>
+            </div>
+            <p>5 Skin-Tailored Facials, 2 Bleaches, 1 Body Bleach, 1 Rica Body Wax, 1 Hands &amp; Legs Wax, 1 Bikini Wax, 2 Manicure &amp; Pedicure Sessions, 2 Hair Spas, 1 Body D-Tan, 1 Body Polishing, 4 Eyebrow Sessions.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FACIAL & CLEANUP -->
+      <div class="rate-columns">
+        <div class="rate-category">
+          <h3 class="category-heading">Facial</h3>
+          <ul class="ledger">
+            <li><span>Fruit Facial</span><strong>&#8377;500/-</strong></li>
+            <li><span>D-Tan Facial</span><strong>&#8377;600/-</strong></li>
+            <li><span>Glow Facial</span><strong>&#8377;700/-</strong></li>
+            <li><span>Lotus Facial</span><strong>&#8377;800/-</strong></li>
+            <li><span>Lotus Pearl Facial</span><strong>&#8377;800/-</strong></li>
+            <li><span>Lotus Gold Facial</span><strong>&#8377;1,000/-</strong></li>
+            <li><span>Lotus Diamond Facial</span><strong>&#8377;1,000/-</strong></li>
+            <li><span>Premium Gold Facial</span><strong>&#8377;1,200/-</strong></li>
+            <li><span>Wine Facial</span><strong>&#8377;1,250/-</strong></li>
+            <li><span>Aroma Vitamin-C Facial</span><strong>&#8377;1,300/-</strong></li>
+            <li><span>Platinum Facial</span><strong>&#8377;1,300/-</strong></li>
+            <li><span>Zeenot Hydrating Facial</span><strong>&#8377;1,500/-</strong></li>
+            <li><span>Raga Facial</span><strong>&#8377;1,500/-</strong></li>
+            <li><span>O+3 Facial (8 Steps)</span><strong>&#8377;1,500/-</strong></li>
+            <li><span>Hydrating Facial</span><strong>&#8377;1,800/-</strong></li>
+            <li><span>O+3 Facial (10 Steps)</span><strong>&#8377;2,000/-</strong></li>
+            <li><span>Kanpeki Facial</span><strong>&#8377;2,000/-</strong></li>
+          </ul>
+        </div>
+
+        <div class="rate-category">
+          <h3 class="category-heading">Cleanup</h3>
+          <ul class="ledger">
+            <li><span>Fruit Cleanup</span><strong>&#8377;400/-</strong></li>
+            <li><span>D-Tan Cleanup</span><strong>&#8377;500/-</strong></li>
+            <li><span>Lotus Cleanup</span><strong>&#8377;550/-</strong></li>
+            <li><span>Pearl Cleanup</span><strong>&#8377;550/-</strong></li>
+            <li><span>Gold Cleanup</span><strong>&#8377;650/-</strong></li>
+            <li><span>Diamond Cleanup</span><strong>&#8377;650/-</strong></li>
+            <li><span>Wine Cleanup</span><strong>&#8377;800/-</strong></li>
+            <li><span>Shahnaz Cleanup</span><strong>&#8377;800/-</strong></li>
+            <li><span>O+3 Cleanup</span><strong>&#8377;1,100/-</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- HAIR, SPA, COLOUR & TREATMENT -->
+      <div class="rate-columns">
+        <div class="rate-category">
+          <h3 class="category-heading">Hair</h3>
+          <ul class="ledger">
+            <li><span>Hair Wash</span><strong>&#8377;250/-</strong></li>
+            <li><span>Blow Dry (Mid-Waist Length)</span><strong>&#8377;250/-</strong></li>
+            <li><span>Hair Wash + Blow Dry</span><strong>&#8377;400/-</strong></li>
+            <li><span>Haircut + Hair Wash + Blow Dry (Trim / U-Cut)</span><strong>&#8377;400/-</strong></li>
+            <li><span>Haircut + Hair Wash + Blow Dry</span><strong>&#8377;500/-</strong></li>
+            <li><span>Hair Wash + Blow Dry + Straightening / Curls (Mid-Waist)</span><strong>&#8377;700/-</strong></li>
+          </ul>
+        </div>
+
+        <div class="rate-category">
+          <h3 class="category-heading">Hair Spa</h3>
+          <ul class="ledger">
+            <li><span>Matrix Spa</span><strong>&#8377;999/-</strong></li>
+            <li><span>L'Or&eacute;al Spa</span><strong>&#8377;1,499/-</strong></li>
+            <li><span>Schwarzkopf Spa</span><strong>&#8377;1,699/-</strong></li>
+            <li><span>Kera Spa</span><strong>&#8377;1,999/-</strong></li>
+            <li><span>Olaplex</span><strong>&#8377;2,999/-</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="rate-columns">
+        <div class="rate-category">
+          <h3 class="category-heading">Hair Colour</h3>
+          <ul class="ledger">
+            <li><span>Root Touch-Up (1–3 Inch)</span><strong>&#8377;1,000/- to &#8377;1,200/-</strong></li>
+            <li><span>Global Hair Colour (Shoulder Length)</span><strong>&#8377;3,000/-</strong></li>
+            <li><span>Global Hair Colour (Shoulder to Mid-Waist)</span><strong>&#8377;4,000/-</strong></li>
+            <li><span>Till Waist Line</span><strong>&#8377;4,500/-</strong></li>
+            <li><span>Above Waist Line</span><strong>&#8377;5,000/-</strong></li>
+          </ul>
+        </div>
+
+        <div class="rate-category">
+          <h3 class="category-heading">Hair Treatment (Mid-Waist Length)</h3>
+          <ul class="ledger">
+            <li><span>Hair Fall Treatment</span><strong>&#8377;1,799/-</strong></li>
+            <li><span>Dandruff Treatment</span><strong>&#8377;1,799/-</strong></li>
+            <li><span>Smoothing</span><strong>&#8377;2,999/-</strong></li>
+            <li><span>Keratin</span><strong>&#8377;3,999/-</strong></li>
+            <li><span>Botox</span><strong>&#8377;4,999/-</strong></li>
+            <li><span>Nanoplastia</span><strong>&#8377;5,999/-</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- THREADING & FACE WAX -->
+      <div class="rate-columns">
+        <div class="rate-category">
+          <h3 class="category-heading">Face Thread Work</h3>
+          <ul class="ledger">
+            <li><span>Eyebrow</span><strong>&#8377;40/-</strong></li>
+            <li><span>Forehead</span><strong>&#8377;10/-</strong></li>
+            <li><span>Upper Lip</span><strong>&#8377;10/-</strong></li>
+            <li><span>Chin</span><strong>&#8377;10/-</strong></li>
+          </ul>
+        </div>
+
+        <div class="rate-category">
+          <h3 class="category-heading">Face Wax</h3>
+          <ul class="ledger">
+            <li><span>Upper Lip</span><strong>&#8377;50/-</strong></li>
+            <li><span>Chin</span><strong>&#8377;50/-</strong></li>
+            <li><span>Half Neck</span><strong>&#8377;50/-</strong></li>
+            <li><span>Full Neck</span><strong>&#8377;100/-</strong></li>
+            <li><span>Sides</span><strong>&#8377;100/-</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- WAX -->
+      <div class="rate-category">
+        <h3 class="category-heading">Wax — Honey, Cream &amp; Rica</h3>
+        <div class="table-wrap">
+          <table class="ledger-table">
+            <thead>
+              <tr>
+                <th>Area</th>
+                <th>Honey</th>
+                <th>Cream</th>
+                <th>Rica</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Underarms</td><td>&#8377;40/-</td><td>&#8377;70/-</td><td>&#8377;100/-</td></tr>
+              <tr><td>Arms</td><td>&#8377;120/-</td><td>&#8377;220/-</td><td>&#8377;300/-</td></tr>
+              <tr><td>Half Legs</td><td>&#8377;150/-</td><td>&#8377;250/-</td><td>&#8377;350/-</td></tr>
+              <tr><td>Full Legs</td><td>&#8377;300/-</td><td>&#8377;450/-</td><td>&#8377;600/-</td></tr>
+              <tr><td>Full Back</td><td>&#8377;150/-</td><td>&#8377;350/-</td><td>&#8377;600/-</td></tr>
+              <tr><td>Tummy</td><td>&#8377;150/-</td><td>&#8377;200/-</td><td>&#8377;300/-</td></tr>
+              <tr><td>Bikini Wax</td><td>&mdash;</td><td>&mdash;</td><td>&#8377;800/-</td></tr>
+              <tr><td>Full Body</td><td>&#8377;700/-</td><td>&#8377;1,300/-</td><td>&#8377;1,900/-</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- MANICURE & PEDICURE -->
+      <div class="rate-columns">
+        <div class="rate-category">
+          <h3 class="category-heading">Manicure &amp; Pedicure</h3>
+          <div class="table-wrap">
+            <table class="ledger-table">
+              <thead>
+                <tr>
+                  <th>Service</th>
+                  <th>Manicure</th>
+                  <th>Pedicure</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Basic</td><td>&#8377;299/-</td><td>&#8377;499/-</td></tr>
+                <tr><td>Crystal</td><td>&#8377;399/-</td><td>&#8377;699/-</td></tr>
+                <tr><td>D-Tan</td><td>&#8377;399/-</td><td>&#8377;599/-</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="rate-category">
+          <h3 class="category-heading">Manicure &amp; Pedicure Combos</h3>
+          <ul class="ledger">
+            <li><span>Basic Combo</span><strong>&#8377;699/-</strong></li>
+            <li><span>D-Tan Combo</span><strong>&#8377;999/-</strong></li>
+            <li><span>Crystal Combo</span><strong>&#8377;999/-</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & LOCATION -->
+  <section id="contact" class="editorial-band band-sandstone band-top-rule">
+    <div class="wrap contact-grid">
+      <div class="contact-statement">
+        <p class="eyebrow-tag">Appointments &amp; Visit</p>
+        <h2>Visit the studio in <em>Jodhpur</em>.</h2>
+        <p>
+          Call or connect with us for bridal dates, occasion bookings, salon appointments, or academy sessions.
+        </p>
+      </div>
+
+      <div class="contact-details">
+        <div class="detail-block">
+          <h4>Address</h4>
+          <p>1, near Assent Academy, Sector 21E, Chopasni Housing Board, Jodhpur, Rajasthan 342008</p>
+        </div>
+
+        <div class="detail-block">
+          <h4>Phone</h4>
+          <p><a href="tel:+917014955458">+91 7014955458</a></p>
+        </div>
+
+        <div class="detail-block">
+          <h4>Social</h4>
+          <p class="social-row">
+            <a href="https://www.instagram.com/neeta_makeup_studio?dmpr=MWZxZWlhYTN5eDVyOQ==" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.facebook.com/share/1BUGrseppX/" target="_blank" rel="noopener noreferrer">Facebook</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLEAN STUDIO FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap footer-stack">
+      <div class="footer-mark">Neeta's</div>
+      <p class="footer-studio">Neeta's Makeup Studio &amp; Academy</p>
+      <p class="footer-copy">&copy; 2026 Neeta's Makeup Studio &amp; Academy, Jodhpur. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- DRAWER NAVIGATION SCRIPT -->
+  <script>
+    (function () {
+      const openBtn = document.getElementById("menuOpen");
+      const closeBtn = document.getElementById("menuClose");
+      const drawer = document.getElementById("navDrawer");
+
+      function openDrawer() {
+        drawer.classList.add("is-open");
+        drawer.setAttribute("aria-hidden", "false");
+        openBtn.setAttribute("aria-expanded", "true");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeDrawer() {
+        drawer.classList.remove("is-open");
+        drawer.setAttribute("aria-hidden", "true");
+        openBtn.setAttribute("aria-expanded", "false");
+        document.body.style.overflow = "";
+        document.querySelectorAll(".drawer-list").forEach((el) => el.classList.remove("active"));
+        document.getElementById("mainNavList").classList.add("active");
+      }
+
+      openBtn.addEventListener("click", openDrawer);
+      closeBtn.addEventListener("click", closeDrawer);
+
+      document.querySelectorAll(".drawer-subbtn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const targetId = btn.getAttribute("data-target");
+          document.querySelectorAll(".drawer-list").forEach((el) => el.classList.remove("active"));
+          document.getElementById(targetId).classList.add("active");
+        });
+      });
+
+      document.querySelectorAll(".drawer-back").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const backId = btn.getAttribute("data-back");
+          document.querySelectorAll(".drawer-list").forEach((el) => el.classList.remove("active"));
+          document.getElementById(backId).classList.add("active");
+        });
+      });
+
+      document.querySelectorAll(".drawer-link").forEach((link) => {
+        link.addEventListener("click", closeDrawer);
+      });
+    })();
+  </script>
+</body>
+</html>
