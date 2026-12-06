@@ -8,6 +8,136 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Subtle interactive accents that blend with existing editorial tokens */
+    .studio-planner {
+      margin-top: 2.25rem;
+      padding: 1.5rem;
+      border: 1px solid rgba(36, 26, 20, 0.14);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.45);
+    }
+    .studio-planner-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+      margin-bottom: 1rem;
+    }
+    .studio-planner-head h3 {
+      margin: 0;
+      font-size: 1.35rem;
+    }
+    .studio-planner-sub {
+      margin: 0;
+      font-size: 0.92rem;
+      opacity: 0.82;
+    }
+    .planner-controls {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 0.85rem;
+      margin-bottom: 1rem;
+    }
+    .planner-field label {
+      display: block;
+      font-size: 0.78rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 0.35rem;
+      opacity: 0.78;
+    }
+    .planner-field select,
+    .planner-field input {
+      width: 100%;
+      padding: 0.65rem 0.75rem;
+      border-radius: 8px;
+      border: 1px solid rgba(36, 26, 20, 0.22);
+      background: #fff;
+      color: inherit;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+    .planner-summary {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem 1.25rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(36, 26, 20, 0.12);
+    }
+    .planner-estimate strong {
+      font-size: 1.15rem;
+      display: block;
+    }
+    .planner-estimate span {
+      font-size: 0.88rem;
+      opacity: 0.8;
+    }
+    .planner-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+    .planner-btn {
+      padding: 0.6rem 1rem;
+      border-radius: 999px;
+      border: 1px solid currentColor;
+      background: transparent;
+      color: inherit;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+    }
+    .planner-btn:hover {
+      opacity: 0.82;
+      transform: translateY(-1px);
+    }
+    .planner-btn-primary {
+      background: #1f2438;
+      border-color: #1f2438;
+      color: #f7f3eb;
+    }
+    .mini-copy-btn {
+      margin-left: 0.5rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      border: 1px solid rgba(36, 26, 20, 0.25);
+      background: transparent;
+      color: inherit;
+      font-family: inherit;
+      font-size: 0.78rem;
+      cursor: pointer;
+    }
+    .mini-copy-btn:hover {
+      background: rgba(36, 26, 20, 0.06);
+    }
+    .occasion-card {
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .occasion-card:hover {
+      transform: translateY(-2px);
+    }
+    .occasion-card.is-selected {
+      outline: 2px solid #b58d3d;
+      outline-offset: 2px;
+    }
+    .live-status-msg {
+      margin-top: 0.6rem;
+      min-height: 1.2rem;
+      font-size: 0.86rem;
+      font-weight: 500;
+    }
+  </style>
 </head>
 <body id="top">
   <!-- TOP EDITORIAL BAR -->
@@ -172,12 +302,12 @@
         <p class="eyebrow-tag">Occasion &amp; Bridal Tariff</p>
         <h2>Transparent tiers for <em>every</em> ceremony.</h2>
         <p class="editorial-copy">
-          Select your celebration below—pricing varies by finish, styling detail, and occasion tier.
+          Click any occasion card below or use the interactive inquiry builder to preview your selected tier and prepare a booking message.
         </p>
       </div>
 
-      <div class="occasion-grid">
-        <article class="occasion-card">
+      <div class="occasion-grid" id="occasionCardsGrid">
+        <article class="occasion-card" data-occasion="Haldi" data-default-rate="6000">
           <div class="occasion-top">
             <h3>Haldi</h3>
             <span class="occasion-tag">Daylight Glow</span>
@@ -188,7 +318,7 @@
           </div>
         </article>
 
-        <article class="occasion-card">
+        <article class="occasion-card" data-occasion="Mayra" data-default-rate="5000">
           <div class="occasion-top">
             <h3>Mayra</h3>
             <span class="occasion-tag">Festive Grace</span>
@@ -198,7 +328,7 @@
           </div>
         </article>
 
-        <article class="occasion-card">
+        <article class="occasion-card" data-occasion="Engagement" data-default-rate="6000">
           <div class="occasion-top">
             <h3>Engagement</h3>
             <span class="occasion-tag">Poised &amp; Radiant</span>
@@ -209,7 +339,7 @@
           </div>
         </article>
 
-        <article class="occasion-card">
+        <article class="occasion-card" data-occasion="Sangeet Look" data-default-rate="8000">
           <div class="occasion-top">
             <h3>Sangeet Look</h3>
             <span class="occasion-tag">Evening &amp; Stage</span>
@@ -221,7 +351,7 @@
           </div>
         </article>
 
-        <article class="occasion-card occasion-featured">
+        <article class="occasion-card occasion-featured is-selected" data-occasion="Wedding" data-default-rate="10000">
           <div class="occasion-top">
             <h3>Wedding</h3>
             <span class="occasion-tag">Bridal Signature</span>
@@ -233,7 +363,7 @@
           </div>
         </article>
 
-        <article class="occasion-card">
+        <article class="occasion-card" data-occasion="Non-HD Wedding" data-default-rate="9000">
           <div class="occasion-top">
             <h3>Non-HD Wedding</h3>
             <span class="occasion-tag">Classic Bridal</span>
@@ -242,6 +372,53 @@
             <div><span>Bridal Look</span><strong>&#8377;9,000</strong></div>
           </div>
         </article>
+      </div>
+
+      <!-- INTERACTIVE LOOK & INQUIRY BUILDER -->
+      <div class="studio-planner" aria-label="Interactive ceremony tariff planner">
+        <div class="studio-planner-head">
+          <h3>Interactive Ceremony &amp; Inquiry Preview</h3>
+          <p class="studio-planner-sub">Includes makeup, hairstyle, draping, eyelashes &amp; eye lenses</p>
+        </div>
+
+        <div class="planner-controls">
+          <div class="planner-field">
+            <label for="occasionSelect">Occasion</label>
+            <select id="occasionSelect">
+              <option value="Wedding" selected>Wedding</option>
+              <option value="Haldi">Haldi</option>
+              <option value="Mayra">Mayra</option>
+              <option value="Engagement">Engagement</option>
+              <option value="Sangeet Look">Sangeet Look</option>
+              <option value="Non-HD Wedding">Non-HD Wedding</option>
+            </select>
+          </div>
+
+          <div class="planner-field">
+            <label for="tierSelect">Tariff Option</label>
+            <select id="tierSelect"></select>
+          </div>
+
+          <div class="planner-field">
+            <label for="eventDateInput">Event Date (Optional)</label>
+            <input type="date" id="eventDateInput" />
+          </div>
+        </div>
+
+        <div class="planner-summary">
+          <div class="planner-estimate">
+            <strong id="plannerRateDisplay">Wedding — Tier I: &#8377;10,000</strong>
+            <span id="plannerNoteDisplay">Tap Copy Inquiry or Call Studio to share your preferred slot.</span>
+          </div>
+
+          <div class="planner-actions">
+            <button type="button" class="planner-btn" id="copyInquiryBtn">Copy Inquiry Note</button>
+            <a href="tel:+917014955458" class="planner-btn planner-btn-primary">Call +91 7014955458</a>
+            <a href="https://maps.app.goo.gl/q8UM6T6gEtorNpi98" target="_blank" rel="noopener noreferrer" class="planner-btn">Google Maps &rarr;</a>
+          </div>
+        </div>
+
+        <p class="live-status-msg" id="plannerStatus" role="status" aria-live="polite"></p>
       </div>
 
       <div class="inline-note">
@@ -531,19 +708,26 @@
         <p class="eyebrow-tag">Appointments &amp; Visit</p>
         <h2>Visit the studio in <em>Jodhpur</em>.</h2>
         <p>
-          Call or connect with us for bridal dates, occasion bookings, salon appointments, or academy sessions.
+          Call, open directions in Google Maps, or connect on social channels for bridal dates, occasion bookings, salon appointments, or academy sessions.
         </p>
       </div>
 
       <div class="contact-details">
         <div class="detail-block">
           <h4>Address</h4>
-          <p>1, near Assent Academy, Sector 21E, Chopasni Housing Board, Jodhpur, Rajasthan 342008</p>
+          <p id="studioAddressText">1, near Assent Academy, Sector 21E, Chopasni Housing Board, Jodhpur, Rajasthan 342008</p>
+          <p>
+            <a href="https://maps.app.goo.gl/q8UM6T6gEtorNpi98" target="_blank" rel="noopener noreferrer">Open in Google Maps &rarr;</a>
+            <button type="button" class="mini-copy-btn" data-copy-target="studioAddressText" data-label="Address">Copy Address</button>
+          </p>
         </div>
 
         <div class="detail-block">
           <h4>Phone</h4>
-          <p><a href="tel:+917014955458">+91 7014955458</a></p>
+          <p>
+            <a href="tel:+917014955458" id="studioPhoneText">+91 7014955458</a>
+            <button type="button" class="mini-copy-btn" data-copy-target="studioPhoneText" data-label="Phone">Copy Number</button>
+          </p>
         </div>
 
         <div class="detail-block">
@@ -566,7 +750,7 @@
     </div>
   </footer>
 
-  <!-- DRAWER NAVIGATION SCRIPT -->
+  <!-- DRAWER NAVIGATION & INTERACTIVE STUDIO SCRIPT -->
   <script>
     (function () {
       const openBtn = document.getElementById("menuOpen");
@@ -611,7 +795,134 @@
       document.querySelectorAll(".drawer-link").forEach((link) => {
         link.addEventListener("click", closeDrawer);
       });
+
+      // Interactive Occasion & Tariff Preview
+      const tariffByOccasion = {
+        "Haldi": [
+          { label: "Standard Tier", price: "₹6,000" },
+          { label: "Signature Tier", price: "₹8,000" }
+        ],
+        "Mayra": [
+          { label: "Occasion Look", price: "₹5,000" }
+        ],
+        "Engagement": [
+          { label: "Standard Tier", price: "₹6,000" },
+          { label: "Signature Tier", price: "₹8,000" }
+        ],
+        "Sangeet Look": [
+          { label: "Tier I", price: "₹8,000" },
+          { label: "Tier II", price: "₹10,000" },
+          { label: "Tier III", price: "₹12,000" }
+        ],
+        "Wedding": [
+          { label: "Tier I", price: "₹10,000" },
+          { label: "Tier II", price: "₹13,000" },
+          { label: "Tier III", price: "₹15,000" }
+        ],
+        "Non-HD Wedding": [
+          { label: "Bridal Look", price: "₹9,000" }
+        ]
+      };
+
+      const occasionSelect = document.getElementById("occasionSelect");
+      const tierSelect = document.getElementById("tierSelect");
+      const eventDateInput = document.getElementById("eventDateInput");
+      const rateDisplay = document.getElementById("plannerRateDisplay");
+      const noteDisplay = document.getElementById("plannerNoteDisplay");
+      const copyInquiryBtn = document.getElementById("copyInquiryBtn");
+      const plannerStatus = document.getElementById("plannerStatus");
+      const cards = document.querySelectorAll("#occasionCardsGrid .occasion-card");
+
+      function syncCardSelection(selectedOccasion) {
+        cards.forEach((card) => {
+          card.classList.toggle("is-selected", card.getAttribute("data-occasion") === selectedOccasion);
+        });
+      }
+
+      function populateTiers(occasionName) {
+        const tiers = tariffByOccasion[occasionName] || [];
+        tierSelect.innerHTML = "";
+        tiers.forEach((tier, idx) => {
+          const opt = document.createElement("option");
+          opt.value = String(idx);
+          opt.textContent = `${tier.label} (${tier.price})`;
+          tierSelect.appendChild(opt);
+        });
+        updatePlannerSummary();
+      }
+
+      function getCurrentInquiryText() {
+        const occasionName = occasionSelect.value;
+        const tiers = tariffByOccasion[occasionName] || [];
+        const tier = tiers[Number(tierSelect.value)] || tiers[0];
+        const dateVal = eventDateInput.value ? ` on ${eventDateInput.value}` : "";
+        return `Hello Neeta's Makeup Studio & Academy, I would like to inquire about ${occasionName} — ${tier.label} (${tier.price})${dateVal} in Jodhpur.`;
+      }
+
+      function updatePlannerSummary() {
+        const occasionName = occasionSelect.value;
+        const tiers = tariffByOccasion[occasionName] || [];
+        const tier = tiers[Number(tierSelect.value)] || tiers[0];
+        if (!tier) return;
+
+        syncCardSelection(occasionName);
+        rateDisplay.textContent = `${occasionName} — ${tier.label}: ${tier.price}`;
+        noteDisplay.textContent = eventDateInput.value
+          ? `Selected date: ${eventDateInput.value} • Includes makeup, hair, draping, lashes & lenses.`
+          : "Includes makeup, hair, draping, lashes & lenses • Optional extensions/accessories on request.";
+      }
+
+      async function copyText(text, successMessage) {
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(text);
+          } else {
+            const temp = document.createElement("textarea");
+            temp.value = text;
+            temp.setAttribute("readonly", "");
+            temp.style.position = "absolute";
+            temp.style.left = "-9999px";
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand("copy");
+            document.body.removeChild(temp);
+          }
+          plannerStatus.textContent = successMessage;
+        } catch (err) {
+          plannerStatus.textContent = "Could not copy automatically—please copy manually.";
+        }
+      }
+
+      occasionSelect.addEventListener("change", () => populateTiers(occasionSelect.value));
+      tierSelect.addEventListener("change", updatePlannerSummary);
+      eventDateInput.addEventListener("change", updatePlannerSummary);
+
+      cards.forEach((card) => {
+        card.addEventListener("click", () => {
+          const occ = card.getAttribute("data-occasion");
+          occasionSelect.value = occ;
+          populateTiers(occ);
+          plannerStatus.textContent = `Selected ${occ}.`;
+        });
+      });
+
+      copyInquiryBtn.addEventListener("click", () => {
+        copyText(getCurrentInquiryText(), "Copied inquiry note to clipboard.");
+      });
+
+      document.querySelectorAll(".mini-copy-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const targetEl = document.getElementById(btn.getAttribute("data-copy-target"));
+          const label = btn.getAttribute("data-label") || "Details";
+          if (targetEl) {
+            copyText(targetEl.textContent.trim(), `${label} copied to clipboard.`);
+          }
+        });
+      });
+
+      populateTiers(occasionSelect.value);
     })();
   </script>
 </body>
 </html>
+
