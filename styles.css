@@ -1068,4 +1068,46 @@ a {
     align-items: start;
     gap: 56px;
   }
+/* Prevent sticky top header from overlapping jumped-to sections or cards */
+section[id],
+.studio-planner,
+.rate-category,
+.salon-card,
+.package-card {
+  scroll-margin-top: 88px;
 }
+
+/* Keep date input clean across mobile browsers */
+.studio-planner input[type="date"] {
+  appearance: none;
+  -webkit-appearance: none;
+  min-height: 44px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(31, 24, 20, 0.22);
+  background-color: #ffffff;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: inherit;
+}
+
+/* Action button group inside inquiry helper */
+.planner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 18px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+
