@@ -408,12 +408,13 @@
         <div class="planner-summary">
           <div class="planner-estimate">
             <strong id="plannerRateDisplay">Wedding — Tier I: &#8377;10,000</strong>
-            <span id="plannerNoteDisplay">Tap Copy Inquiry or Call Studio to share your preferred slot.</span>
+            <span id="plannerNoteDisplay">Open WhatsApp, copy your note, or call the studio to share your preferred slot.</span>
           </div>
 
           <div class="planner-actions">
+            <a id="whatsappInquiryLink" href="https://wa.me/917014955458" target="_blank" rel="noopener noreferrer" class="planner-btn planner-btn-primary">Send on WhatsApp</a>
             <button type="button" class="planner-btn" id="copyInquiryBtn">Copy Inquiry Note</button>
-            <a href="tel:+917014955458" class="planner-btn planner-btn-primary">Call +91 7014955458</a>
+            <a href="tel:+917014955458" class="planner-btn">Call +91 7014955458</a>
             <a href="https://maps.app.goo.gl/q8UM6T6gEtorNpi98" target="_blank" rel="noopener noreferrer" class="planner-btn">Google Maps &rarr;</a>
           </div>
         </div>
@@ -542,9 +543,9 @@
             <li><span>Platinum Facial</span><strong>&#8377;1,300/-</strong></li>
             <li><span>Zeenot Hydrating Facial</span><strong>&#8377;1,500/-</strong></li>
             <li><span>Raga Facial</span><strong>&#8377;1,500/-</strong></li>
-            <li><span>O+3 Facial (8 Steps)</span><strong>&#8377;1,500/-</strong></li>
+            <li><span>O3+ Facial (8 Steps)</span><strong>&#8377;1,500/-</strong></li>
             <li><span>Hydrating Facial</span><strong>&#8377;1,800/-</strong></li>
-            <li><span>O+3 Facial (10 Steps)</span><strong>&#8377;2,000/-</strong></li>
+            <li><span>O3+ Facial (10 Steps)</span><strong>&#8377;2,000/-</strong></li>
             <li><span>Kanpeki Facial</span><strong>&#8377;2,000/-</strong></li>
           </ul>
         </div>
@@ -560,7 +561,7 @@
             <li><span>Diamond Cleanup</span><strong>&#8377;650/-</strong></li>
             <li><span>Wine Cleanup</span><strong>&#8377;800/-</strong></li>
             <li><span>Shahnaz Cleanup</span><strong>&#8377;800/-</strong></li>
-            <li><span>O+3 Cleanup</span><strong>&#8377;1,100/-</strong></li>
+            <li><span>O3+ Cleanup</span><strong>&#8377;1,100/-</strong></li>
           </ul>
         </div>
       </div>
@@ -708,7 +709,7 @@
         <p class="eyebrow-tag">Appointments &amp; Visit</p>
         <h2>Visit the studio in <em>Jodhpur</em>.</h2>
         <p>
-          Call, open directions in Google Maps, or connect on social channels for bridal dates, occasion bookings, salon appointments, or academy sessions.
+          Message on WhatsApp, call, open directions in Google Maps, or connect on social channels for bridal dates, occasion bookings, salon appointments, or academy sessions.
         </p>
       </div>
 
@@ -723,7 +724,7 @@
         </div>
 
         <div class="detail-block">
-          <h4>Phone</h4>
+          <h4>Phone &amp; WhatsApp</h4>
           <p>
             <a href="tel:+917014955458" id="studioPhoneText">+91 7014955458</a>
             <button type="button" class="mini-copy-btn" data-copy-target="studioPhoneText" data-label="Phone">Copy Number</button>
@@ -829,6 +830,7 @@
       const eventDateInput = document.getElementById("eventDateInput");
       const rateDisplay = document.getElementById("plannerRateDisplay");
       const noteDisplay = document.getElementById("plannerNoteDisplay");
+      const whatsappLink = document.getElementById("whatsappInquiryLink");
       const copyInquiryBtn = document.getElementById("copyInquiryBtn");
       const plannerStatus = document.getElementById("plannerStatus");
       const cards = document.querySelectorAll("#occasionCardsGrid .occasion-card");
@@ -870,6 +872,11 @@
         noteDisplay.textContent = eventDateInput.value
           ? `Selected date: ${eventDateInput.value} • Includes makeup, hair, draping, lashes & lenses.`
           : "Includes makeup, hair, draping, lashes & lenses • Optional extensions/accessories on request.";
+
+        if (whatsappLink) {
+          const inquiryText = getCurrentInquiryText();
+          whatsappLink.href = `https://wa.me/917014955458?text=${encodeURIComponent(inquiryText)}`;
+        }
       }
 
       async function copyText(text, successMessage) {
@@ -925,4 +932,3 @@
   </script>
 </body>
 </html>
-
